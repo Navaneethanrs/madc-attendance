@@ -14,7 +14,7 @@ class ApiConfig {
   // For local development on a physical Android phone, use your
   // computer's LAN IP, e.g. http://192.168.1.20:5000/api
   // (10.0.2.2 is the special alias for "host machine" on the Android emulator).
-  static const String defaultBaseUrl = 'http://10.0.2.2:5000/api';
+  static const String defaultBaseUrl = 'https://madc-attendance.onrender.com/api';
 
   String _baseUrl = defaultBaseUrl;
   String get baseUrl => _baseUrl;
