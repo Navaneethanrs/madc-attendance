@@ -1,0 +1,27 @@
+# Node modules & logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# Flutter / Android / iOS build artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+android/.gradle/
+android/app/build/
+android/captures/
+ios/.generated/
+ios/Pods/
+ios/Runner.xcworkspace
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
